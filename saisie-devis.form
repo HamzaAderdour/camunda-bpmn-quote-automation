@@ -1,0 +1,45 @@
+{
+  "id": "saisie-devis",
+  "type": "default",
+  "executionPlatform": "Camunda Cloud",
+  "executionPlatformVersion": "8.8.0",
+  "schemaVersion": 16,
+  "components": [
+    {
+      "id": "Champ_1",
+      "type": "text",
+      "text": "### Demande de devis\nSaisir un numéro unique. Pour le test d’erreur, saisir le produit 999."
+    },
+    {
+      "id": "Champ_2",
+      "type": "textfield",
+      "label": "Numéro de devis",
+      "key": "devisId",
+      "validate": {
+        "required": true
+      }
+    },
+    {
+      "id": "Champ_3",
+      "type": "number",
+      "label": "Identifiant produit",
+      "key": "produitId",
+      "decimalDigits": 0,
+      "validate": {
+        "required": true,
+        "min": 1
+      }
+    },
+    {
+      "id": "Champ_4",
+      "type": "number",
+      "label": "Quantité",
+      "key": "quantite",
+      "decimalDigits": 0,
+      "validate": {
+        "required": true,
+        "min": 1
+      }
+    }
+  ]
+}

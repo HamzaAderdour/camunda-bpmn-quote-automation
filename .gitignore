@@ -1,0 +1,13 @@
+.env
+.env.*
+!.env.example
+connector-secrets.txt
+.DS_Store
+Thumbs.db
+node_modules/
+dist/
+build/
+coverage/
+*.log
+rapport.html
+evenements.csv

@@ -1,0 +1,16 @@
+{
+  "name": "projet-bpmn-devis",
+  "version": "1.0.0",
+  "description": "Sujet 3 - Vente en gros : Demande de devis (Camunda 8.8, OpenAI ChatGPT REST Connector & Process Mining)",
+  "type": "module",
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "scripts": {
+    "etat": "node projet.mjs etat",
+    "deployer": "node projet.mjs deployer",
+    "demarrer": "node projet.mjs demarrer",
+    "test-ia": "node projet.mjs test-ia",
+    "rapport": "node projet.mjs rapport"
+  }
+}

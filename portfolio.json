@@ -1,0 +1,12 @@
+{
+  "title_en": "Camunda 8 Wholesale Quote Automation",
+  "title_fr": "Automatisation des devis de gros avec Camunda 8",
+  "category": "academic",
+  "domain": "Process Automation & AI",
+  "metrics": [
+    "Camunda 8 BPMN Orchestration",
+    "Solvency & Quote Approval Routing",
+    "LLM-Assisted Quote Drafting"
+  ],
+  "featured_order": 5
+}

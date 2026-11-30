@@ -1,0 +1,19 @@
+{
+  "id": "preparation-palette",
+  "type": "default",
+  "executionPlatform": "Camunda Cloud",
+  "executionPlatformVersion": "8.8.0",
+  "schemaVersion": 16,
+  "components": [
+    {
+      "id": "Champ_1",
+      "type": "text",
+      "text": "**Devis {{devisId}}**\n\nProduit : {{title}}  \nPrix unitaire : {{price}} $  \nQuantité : {{quantite}}  \nMontant : {{montantDevis}} $"
+    },
+    {
+      "id": "Champ_2",
+      "type": "text",
+      "text": "Terminer cette tâche une fois la palette préparée."
+    }
+  ]
+}

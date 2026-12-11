@@ -9,5 +9,6 @@
     "LLM-Assisted Quote Drafting"
   ],
   "featured_order": 5,
-  "display_title": "Camunda 8 Wholesale Quote Automation"
+  "display_title": "Camunda 8 Wholesale Quote Automation",
+  "cover_image": "assets/cover.jpg"
 }

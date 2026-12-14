@@ -10,5 +10,7 @@
   ],
   "featured_order": 5,
   "display_title": "Camunda 8 Wholesale Quote Automation",
-  "cover_image": "assets/cover.jpg"
+  "cover_image": "assets/cover.jpg",
+  "domain_fr": "Automatisation BPMN & IA",
+  "summary_fr": "Automatisation du traitement de devis sous Camunda 8 et process mining assisté par l’API OpenAI."
 }
